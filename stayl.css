@@ -1,0 +1,160 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.att{
+    color: gray;
+    font-size: 18px;
+}
+ul{
+    display: flex;
+    gap: 30px;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    margin-top: 100px;
+}
+.font{
+    font-size: 50px;
+    
+}
+.liner{
+    font-size: 20px;
+    letter-spacing: 6px;
+    font-family: "Cinzel", serif;
+
+    background : linear-gradient(
+        90deg,
+        #B90160 0%,
+        
+        #2E3192 100%
+    );
+
+    -webkit-background-clip: border-box;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: aliceblue;
+}
+.aa{
+    color: white;
+}
+.dic{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+span {
+    font-size: 35px;
+    letter-spacing: 6px;
+    font-family: "Cinzel", serif;
+
+    background: linear-gradient(
+        90deg,
+         #B90160 0%,   
+         #2E3192 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+}
+.fontt{
+    font-size: 50px;
+    text-align: center;
+}
+.box{
+    width: 344px;
+    height: 414px;
+}
+.greee{
+    color: gray;
+    text-align: center;
+}
+.ccc{
+    text-align: center;
+    margin-top: 10px;
+}
+.liner2{
+    
+    
+    font-family: "Cinzel", serif;
+
+    background : linear-gradient(
+        90deg,
+        #D4145A 0%,
+        
+        #2E3192 100%
+    );
+
+    -webkit-background-clip: border-box;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 100%;
+    height: 357px;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 120px;
+    position: relative;
+}
+.boxotaa{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.wita{
+    width: 436px;
+    height: 187px;
+    background-color: aliceblue;
+}
+.margn{
+    text-align: center;
+    margin: auto;
+    padding-top: 50px;
+}
+.pazishn{
+    position: absolute;
+    top: 20px;
+}
+.pazishn2{
+    position: absolute;
+    top: 20px;
+    right: 200px;
+}
+.pazishn3{
+    position: absolute;
+    left: 200px;
+    top: 20px;
+}
+.ohiri{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.grttt{
+    color: gray;
+}
+.with290{
+    width: 1500px;
+    margin: auto;
+}
+.container {
+  display: flex;
+}
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+}
+@media (max-width: 900px) {
+  .container {
+    flex-wrap: wrap;
+  }
+}
